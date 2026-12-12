@@ -11,7 +11,7 @@ cv:
         location: Milan, Italy
         start_date: 2026
         end_date: 2029
-        summary: Teaching assistant and lab assistant for the English-taught Master’s course "Collaborative Robotics" in Mechanical Engineering at Politecnico di Milano. The activity includes assisting with lectures, supervising hands-on laboratory exercises, and providing ongoing academic support to students.
+        summary: 'Teaching assistant and lab tutor for the English-taught Master’s course "Collaborative Robotics" in Mechanical Engineering at Politecnico di Milano.'
 
     Education:
       - institution: "Politecnico di Milano, Department of Mechanical Engineering"
@@ -78,27 +78,24 @@ cv:
         summary: "Native"
 
       - name: English
-        summary: "Fluent"
+        summary: "Fluent <em>[(C1) - IELTS Certified (2023)]</em>"
 
     Interests:
-      - name: Interest Area 1
-        icon: fa-solid fa-robot
-        keywords: "Short description of this interest area"
+      - name: Biomechanics & Physiological Modelling
+        icon: fa-solid fa-person-walking
+        keywords: "Computational modelling of human movement, cerebral blood flow, and protein clearance in cognitive decline and Alzheimer's disease"
 
-      - name: Interest Area 2
+      - name: Wearable & Unobtrusive Sensing
         icon: fa-solid fa-microchip
-        keywords: "Short description of this interest area"
+        keywords: "Wearable gait and exercise monitoring, unobtrusive bed-based sleep sensing, and objective Paralympic assessment protocols"
 
-      - name: Interest Area 3
+      - name: Neurodegeneration, Sleep & Assistive Tech
         icon: fa-solid fa-brain
-        keywords: "Short description of this interest area"
+        keywords: "Movement-sleep-Alzheimer's interactions, autonomous exoskeleton control for older adults, and rehabilitation engineering"
 
     Projects:
-      - name: Project Title 1
-        summary: Two lines describing the project, its goal and your role.
+      - name: Movement, Cerebral Hemodynamics & Protein Clearance in AD
+        summary: "Ph.D. research combining ecological wearable gait/exercise tracking with mathematical modelling of cerebral blood flow and disease-related protein clearance; I develop models and data pipelines to link movement to neurodegenerative mechanisms."
 
-      - name: Project Title 2
-        summary: Two lines describing the project, its goal and your role.
-
-      - name: Project Title 3
-        summary: Two lines describing the project, its goal and your role.
+      - name: INSIEME — Autonomous Exoskeleton Control for Older Adults
+        summary: "Politecnico di Milano project adapting the control and command interfaces of a commercial exoskeleton for independent use by older adults; I work on control adaptation and user-centered movement support for safe autonomous assistance."

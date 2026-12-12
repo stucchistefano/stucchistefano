@@ -1,27 +1,31 @@
 ---
 layout: project
-title: Thesis Project
-period: 2025
-description: "One-line summary of your Master's thesis."
-img: assets/img/3.jpg
+title: Atoqqippaa
+period: June 2024
+description: "Development of a circular economy model for the recovery and reuse of composite materials from end-of-life kayaks, aimed at manufacturing first-aid equipment."
+img: assets/img/pr6.jpeg
 importance: 6
-tags: [Thesis, Tag 2, Tag 3, Tag 4, Tag 5]
+tags: [Circular Economy, Sustainable Design, Composite Materials]
 ---
 
-# Thesis Project
+# Atoqqippaa - From Kayaks to Emergency Equipment
 
-**Thesis Project** is the work I carried out for my [Master's / Bachelor's] thesis at [University], supervised by [Supervisor Name]. The thesis addresses [problem] through [approach].
+**Atoqqippaa** is a project developed as part of the *Manufacturing and De-manufacturing of Sports Equipment* course at [Politecnico di Milano](https://www.polimi.it/), together with [Greta Baronchelli](https://www.linkedin.com/in/greta-baronchelli/), [Allegra Bianucci](https://www.linkedin.com/in/allegra-bianucci-a44061331/) and [Claudio Biffi](https://www.linkedin.com/in/claudio-biffi-b662b2180/).
 
-## My Contribution
+The project addresses the challenge of recycling composite materials, with particular focus on products made from fibreglass and polyester resin. 
 
-I was responsible for the full development of the project, from the initial design to the final validation.
+The concept involves developing a recovery supply chain for end-of-life kayaks and boats, transforming recovered composite materials into new products for the healthcare and emergency response sectors.
+
+The name **Atoqqippaa** comes from the Inuit language and means “to recycle”. The project proposes a circular economy model connecting the sports equipment industry with the emergency management and medical equipment sectors.
+
+## My Contribution: Circular Design & Composite Material Recovery
+
+While developing a circular economy model for end-of-life composite materials, my primary focus centered around **material recovery and recycling**, **sustainable product development**, and **industrial process analysis**.
 
 Key aspects of my work included:
 
-- **Design:** Describe the design choices.
-- **Implementation:** Describe what you built.
-- **Validation:** Describe how you tested it and what you found.
+- **Composite Material Recovery:** Analysed the characteristics and recovery potential of end-of-life glass-fibre and polyester-resin kayaks, defining a mechanical recycling process involving component removal, cleaning, shredding, and sieving to obtain recycled glass-fibre powder.
 
-## Source Code
+- **Sustainable Product Development:** Identified scoop stretchers and spinal boards as potential applications for the recovered material, investigating how recycled composite powder could be incorporated into new components alongside virgin glass fibres.
 
-Add a link to the poster, the slides or the report here (or remove this section).
+- **Manufacturing and Business Model Development:** Evaluated manufacturing technologies such as Vacuum Infusion and Resin Transfer Moulding (RTM), together with collection, recycling, and production costs. Contributed to defining an industrial supply chain connecting the sports equipment and emergency medical sectors.

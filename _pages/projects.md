@@ -1,8 +1,8 @@
 ---
 layout: page
-title: projects
+title: <strong>Projects</strong>
 permalink: /projects/
-description: A collection of projects I've built over the years, spanning my academic studies, research and personal interests.
+description: A collection of projects I've built over the years - spanning my academic studies, research and personal interests.
 nav: true
 nav_order: 3
 ---

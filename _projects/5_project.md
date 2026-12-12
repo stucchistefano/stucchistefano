@@ -1,28 +1,30 @@
 ---
 layout: project
-title: University Coursework Project
-period: 2024
-description: "One-line summary of a project built for the course [Course Name] at [University]."
-img: assets/img/6.jpg
-importance: 5
-tags: [Tag 1, Coursework, Tag 3, Tag 4]
-github: https://github.com/your-github-username/your-repository
+title: Analysis of Vibrational Transmission
+period: December 2023
+description: "Experimental analysis of vibration transmission during road cycling, with particular focus on cyclist comfort and vibration exposure."
+img: assets/img/pr5.jpeg
+importance: 9
+tags: [Vibration Analysis, Experimental Testing, Cycling Performance]
+#github: https://github.com/your-github-username/your-repository
 ---
 
-# University Coursework Project
+# Analysis of Vibrational Transmission and Exposure during Road Cycling
 
-**University Coursework Project** was developed for the course [Course Name] at [University], together with [team members]. The goal was to [what you had to build or solve].
+The project was developed as part of the <em>Data Analysis for Mechanical Systems</em> course at [Politecnico di Milano](https://www.polimi.it/), together with [Luca Andriolo](https://www.linkedin.com/in/luca-andriolo-600515401/), [Allegra Bianucci](https://www.linkedin.com/in/allegra-bianucci-a44061331/), [Claudio Biffi](https://www.linkedin.com/in/claudio-biffi-b662b2180/) and [Ian van Ham](https://www.linkedin.com/in/ian-van-ham-7b45a3220/?trk=people_directory), under the supervision of Prof. [Diego Scaccabarozzi](https://www.mecc.polimi.it/it/personale/diego.scaccabarozzi).
 
-## My Contribution: [Your Part]
+The work focuses on analysing the vibrational response of a road bicycle and the transmission of vibrations from the mechanical system to the cyclist's body. The aim is to understand how different riding conditions, road surfaces and tyre pressures influence comfort and vibration exposure while cycling.
 
-Within the team, I was in charge of **[area 1]** and **[area 2]**.
+The activities combined laboratory experiments and on-road testing, using accelerometers to acquire signals that were subsequently analysed in both the time and frequency domains.
+
+## My Contribution: Experimental Vibration Analysis & Cyclist Exposure Assessment
+
+While investigating vibration transmission in road cycling, my primary focus centered around **experimental testing**, **vibration signal analysis**, and **cyclist exposure assessment**.
 
 Key aspects of my work included:
 
-- **Part 1:** Describe what you did.
-- **Part 2:** Describe what you did.
-- **Result:** Describe the final outcome and, if any, the grade or feedback received.
+- **Experimental Testing and Data Acquisition:** Conducted laboratory and on-road tests using triaxial accelerometers positioned on the bicycle and at the cyclist's contact points, collecting data under different road surfaces, tyre pressures, and riding conditions.
 
-## Source Code
+- **Vibration Characterisation and Numerical Analysis:** Analysed vibration signals in both the time and frequency domains using RMS values, Power Spectral Density (PSD), natural frequencies, and transmissibility functions. Complemented experimental results with FEM simulations to investigate the bicycle frame's dynamic behaviour.
 
-[your-github-username/your-repository](https://github.com/your-github-username/your-repository)
+- **Cyclist Exposure and Comfort Assessment:** Evaluated vibration transmission to the hand-arm system and lower back, distinguishing the bicycle's structural response from the vibrations actually experienced by the cyclist.

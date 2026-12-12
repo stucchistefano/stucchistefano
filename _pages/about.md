@@ -1,6 +1,6 @@
 ---
 layout: about
-title: About Me
+title: <strong>About Me</strong>
 permalink: /
 subtitle: "<em>PhD Student in Mechanical Engineering at Politecnico di Milano</em>"
 

@@ -1,28 +1,27 @@
 ---
 layout: project
-title: Collaborative Research Project
-period: July 2026
-description: "One-line summary of a research project built in collaboration with a colleague."
-img: assets/img/1.jpg
-importance: 1
-tags: [Research, Collaboration, Tag 3]
-github: https://github.com/your-github-username/your-repository
+title: "ReActive"
+period: June 2025
+description: "Design of a smart garment integrating surface electromyography (EMG) and functional electrical stimulation (FES) technologies to support elderly rehabilitation through assisted cycling activities."
+img: assets/img/pr1.jpeg
+importance: 2
+tags: [Wearable Technology, Rehabilitation, Smart Textiles]
+#github: https://github.com/your-github-username/your-repository
 ---
 
-# Collaborative Research Project
+# ReActive
 
-**Collaborative Research Project** is a project developed during my [Ph.D. / job / studies] at [Institution], built alongside my colleague [Colleague Name](https://example.com). The project focuses on [what the project aims to achieve] using [main technology or method].
+**ReActive** is a project developed as part of the <em>Industrial Design Studio for Wearable Sport</em> course at [Politecnico di Milano](https://www.polimi.it/), in collaboration with [Leonardo Comotti](https://www.linkedin.com/in/leonardo-comotti-828bb42a1/) and [Alberto Pietrobon](https://www.linkedin.com/in/alberto-pietrobon-b97182274/), under the supervision of Prof. [Giuseppe Andreoni](https://dipartimentodesign.polimi.it/it/personale/giuseppe.andreoni) and co-supervisor [Denise Bentivoglio](https://dipartimentodesign.polimi.it/it/personale/denise.bentivoglio).
+The project focused on the design of smart trousers integrating surface electromyography (EMG) and functional electrical stimulation (FES) technologies. The aim is to improve the autonomy and ease of use of the [FES-bike](https://www.linkedin.com/company/festrike-polimi/home/) system developed at Politecnico di Milano.
 
-## My Contribution: [Your Main Focus]
+## My Contribution: Wearable Technology Integration & Smart Garment Design
 
-While developing complex projects requires a strong collaborative effort, my primary focus centered around **[area 1]** and **[area 2]**.
+While designing a smart garment for FES-assisted rehabilitation, my primary focus centered around **EMG and FES integration**, **wearable design and electrode positioning**, and **user-centred usability**.
 
 Key aspects of my work included:
 
-- **Key point 1:** Describe what you implemented and what result it produced.
-- **Key point 2:** Describe what you implemented and what result it produced.
-- **Key point 3:** Describe what you implemented and what result it produced.
+- **EMG and FES Integration:** Designed a wearable system integrating EMG recording and FES stimulation electrodes while keeping their respective electronic systems separate, allowing both technologies to be incorporated into a single garment.
 
-## Source Code
+- **Electrode Positioning and Garment Design:** Defined electrode locations according to SENIAM guidelines and developed the garment pattern using Autodesk Inventor. Selected conductive materials and textile electrodes to ensure elasticity, washability, and low skin-contact impedance.
 
-[your-github-username/your-repository](https://github.com/your-github-username/your-repository)
+- **Prototyping and Signal Validation:** Developed a preliminary prototype to assess the feasibility of the technological integration and tested EMG signal acquisition on the rectus femoris, confirming the system's ability to correctly detect muscle activity.
