@@ -4,6 +4,8 @@ title: Sport for Inclusion and Active Ageing
 period: June 2025
 description: "Design of mechanical and ergonomic solutions to improve the accessibility, safety and comfort of a functional electrical stimulation (FES) tricycle."
 img: assets/img/pr2.jpeg
+photo: assets/img/pr2.jpeg
+#photo_caption: "Didascalia sotto la foto (facoltativa)"
 importance: 3
 tags: [User-Centred Design, Ergonomics, Mechanical Design]
 #github: https://github.com/your-github-username/your-repository

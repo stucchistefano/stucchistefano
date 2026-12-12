@@ -4,6 +4,8 @@ title: Finite Element Analysis of Sports Equipment
 period: December 2024
 description: "Finite element modelling, structural analysis and numerical optimisation of sports equipment, including composite athletic prostheses, aluminium bicycle frames and additively manufactured lattice structures."
 img: assets/img/pr9.jpeg
+photo: assets/img/pr9.jpeg
+#photo_caption: "Didascalia sotto la foto (facoltativa)"
 importance: 7
 tags: [Finite Element Analysis, FEM, Structural Mechanics, Structural Optimisation]
 ---

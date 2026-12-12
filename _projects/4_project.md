@@ -4,6 +4,8 @@ title: OpenCap Validation
 period: June 2024
 description: "Kinematic and dynamic validation of the OpenCap motion capture system through comparison with Xsens inertial sensors."
 img: assets/img/pr4.jpeg
+photo: assets/img/pr4.jpeg
+#photo_caption: "Didascalia sotto la foto (facoltativa)"
 importance: 8
 tags: [Sports Biomechanics, Motion Capture, Data Analysis]
 #github: https://github.com/your-github-username/your-repository

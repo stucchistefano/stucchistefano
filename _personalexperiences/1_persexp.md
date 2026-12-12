@@ -2,10 +2,12 @@
 layout: project
 title: Missionary Experience in Madagascar
 period: August 2023
-description: "Summer 2023 | Madagascar: Antananarivo and a village in the inland region"
-img: assets/img/pr1.jpeg
+description: "Summer 2023 | Antananarivo and inland village, Madagascar: Educational support and community building"
+img: assets/img/per1.jpeg
+photo: assets/img/per1.jpeg
+#photo_caption: "Didascalia sotto la foto (facoltativa)"
 importance: 1
-tags: [TAG1, TAG2, TAG3]
+tags: [Cooperation, Presence & Sharing, Social Awareness]
 #github: https://github.com/your-github-username/your-repository
 ---
 

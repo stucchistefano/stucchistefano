@@ -2,10 +2,12 @@
 layout: project
 title: Via Micaelica Pilgrimage
 period: August 2021
-description: "Summer 2021 | Apulia, Italy: A Pilgrimage along the last 150 km of the famous Via Micaelica"
-img: assets/img/pr1.jpeg
+description: "Summer 2021 | Apulia, Italy: 150 km walking pilgrimage to Monte Sant'Angelo (#molamia)"
+img: assets/img/per4.jpeg
+photo: assets/img/per4.jpeg
+#photo_caption: "Didascalia sotto la foto (facoltativa)"
 importance: 4
-tags: [TAG1, TAG2, TAG3]
+tags: [Resilience, Perseverance, Mutual Support]
 #github: https://github.com/your-github-username/your-repository
 ---
 

@@ -1,6 +1,45 @@
 ---
 layout: default
 ---
+<style>
+  /* Optional photo of a project / personal experience page (front matter: photo, photo_caption, photo_align) */
+  .project-photo {
+    float: right;
+    width: 38%;
+    max-width: 340px;
+    margin: 0.25rem 0 1rem 1.75rem;
+  }
+  .project-photo.left {
+    float: left;
+    margin: 0.25rem 1.75rem 1rem 0;
+  }
+  .project-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  }
+  .project-photo figcaption {
+    margin-top: 0.5rem;
+    font-family: monospace;
+    font-size: 0.85rem;
+    color: var(--global-text-color);
+  }
+  .project-end {
+    clear: both;
+  }
+  @media (max-width: 700px) {
+    .project-photo,
+    .project-photo.left {
+      float: none;
+      width: 100%;
+      max-width: none;
+      margin: 0 0 1rem 0;
+    }
+  }
+</style>
+
 <div class="post">
   <header class="post-header">
     <h1 class="post-title">{{ page.title }}</h1>
@@ -9,6 +48,15 @@ layout: default
   </header>
 
   <article>
+    {% if page.photo %}
+      <figure class="project-photo{% if page.photo_align == 'left' %} left{% endif %}">
+        <img src="{{ page.photo | relative_url }}" alt="{{ page.photo_alt | default: page.title }}" loading="lazy">
+        {% if page.photo_caption %}<figcaption>{{ page.photo_caption }}</figcaption>{% endif %}
+      </figure>
+    {% endif %}
+
     {{ content }}
+
+    <div class="project-end"></div>
   </article>
 </div>

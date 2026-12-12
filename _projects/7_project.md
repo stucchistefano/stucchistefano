@@ -4,6 +4,8 @@ title: Objective Assessment of Paralympic Water Polo Athletes
 period: March 2026
 description: "Development of an integrated biomechanical and data-driven framework for the functional and technical assessment of Paralympic water polo athletes, aimed at improving objectivity in sport classification."
 img: assets/img/pr7.jpeg
+photo: assets/img/pr7.jpeg
+#photo_caption: "Didascalia sotto la foto (facoltativa)"
 importance: 1
 tags: [Master's Thesis, Paralympic Sports, Biomechanics, Motion Analysis, Data Analysis, Paralympic Classification]
 ---

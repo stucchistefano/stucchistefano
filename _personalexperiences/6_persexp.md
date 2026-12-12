@@ -3,7 +3,9 @@ layout: project
 title: Summer Recreation Centre - CRE
 period: June-July from 2015 to 2024
 description: "Summer 2015-2024 | Brembate di Sopra, Italy: Youth animation and coordination at CRE - Centro Ricreativo Estivo"
-img: assets/img/pr1.jpeg
+img: assets/img/per6.jpeg
+photo: assets/img/per6.jpeg
+#photo_caption: "Didascalia sotto la foto (facoltativa)"
 importance: 6
 tags: [Responsibility, Teamwork, Youth Mentoring]
 #github: https://github.com/your-github-username/your-repository

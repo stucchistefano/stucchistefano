@@ -62,6 +62,20 @@ cv:
         releaseDate: "2025-01-01"
         summary: "<strong>Article title</strong>: VRocky - A VR Boxing Simulator for Amateurs and Young Students with Disabilities."
 
+    Conferences, Trade Fairs & Events:
+      - title: Soft Robotics for Healthcare (SoRoH) – Bristol, United Kingdom
+        releaseDate: "2026-01-01"
+        summary: "Attendance at an international conference dedicated to applications of soft robotics in healthcare and biomedical fields."
+
+      - title: FSB Forum Italy – Bergamo, Italy
+        releaseDate: "2026-01-01"
+        summary: "Attendance at the forum <em>“Sport for Everyone and Every Ability: Accessibility, Inclusion and New Perspectives for Sports Spaces and Infrastructure.”</em>"
+
+      - title: Annual Training and Refresher Meeting for INAIL Staff – CONI HQ, Milan, Italy
+        releaseDate: "2026-01-01"
+        summary: 'Attendance at the annual training and refresher event <em>("Incontro annuale formativo e di aggiornamento rivolto al personale INAIL")</em> hosted by CONI.'
+
+
     Skills:
       - name: Coding
         level: Advanced

@@ -4,6 +4,8 @@ title: Analysis of Vibrational Transmission
 period: December 2023
 description: "Experimental analysis of vibration transmission during road cycling, with particular focus on cyclist comfort and vibration exposure."
 img: assets/img/pr5.jpeg
+photo: assets/img/pr5.jpeg
+#photo_caption: "Didascalia sotto la foto (facoltativa)"
 importance: 9
 tags: [Vibration Analysis, Experimental Testing, Cycling Performance]
 #github: https://github.com/your-github-username/your-repository

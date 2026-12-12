@@ -2,10 +2,12 @@
 layout: project
 title: Brancaccio District
 period: August 2019
-description: "Summer 2019 | Palermo, Italy: Recreative Activities in the Brancaccio District"
-img: assets/img/pr1.jpeg
+description: "Summer 2019 | Palermo, Italy: Community engagement, youth activities, and social inclusion in Brancaccio"
+img: assets/img/per5.jpeg
+photo: assets/img/per5.jpeg
+#photo_caption: "Didascalia sotto la foto (facoltativa)"
 importance: 5
-tags: [TAG1, TAG2, TAG3]
+tags: [Community Inclusion, Legality & Memory, Active Listening]
 #github: https://github.com/your-github-username/your-repository
 ---
 

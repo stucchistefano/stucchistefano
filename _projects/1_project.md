@@ -4,6 +4,8 @@ title: "ReActive"
 period: June 2025
 description: "Design of a smart garment integrating surface electromyography (EMG) and functional electrical stimulation (FES) technologies to support elderly rehabilitation through assisted cycling activities."
 img: assets/img/pr1.jpeg
+photo: assets/img/pr1.jpeg
+#photo_caption: "Didascalia sotto la foto (facoltativa)"
 importance: 2
 tags: [Wearable Technology, Rehabilitation, Smart Textiles]
 #github: https://github.com/your-github-username/your-repository

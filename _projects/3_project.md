@@ -4,6 +4,8 @@ title: VRocky
 period: January 2025
 description: "Development of an interactive virtual reality boxing simulator using Unity and motion capture technologies, with applications in motor learning and cognitive training."
 img: assets/img/pr3.jpeg
+photo: assets/img/pr3.jpeg
+#photo_caption: "Didascalia sotto la foto (facoltativa)"
 importance: 5
 tags: [Virtual Reality, Game Design, Motor Learning]
 ---

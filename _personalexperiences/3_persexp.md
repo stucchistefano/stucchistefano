@@ -2,10 +2,12 @@
 layout: project
 title: Through the Places of the Holy Land
 period: August 2022
-description: "Summer 2022 | Israel and Palestine: A Journey Through the Places of the Holy Land"
-img: assets/img/pr1.jpeg
+description: "Summer 2022 | Israel and Palestine: Historical, cultural, and human encounters across the region"
+img: assets/img/per3.jpeg
+photo: assets/img/per3.jpeg
+#photo_caption: "Didascalia sotto la foto (facoltativa)"
 importance: 3
-tags: [TAG1, TAG2, TAG3]
+tags: [Dialogue, Cultural Awareness, Empathy]
 #github: https://github.com/your-github-username/your-repository
 ---
 

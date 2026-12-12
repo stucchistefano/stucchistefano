@@ -4,6 +4,8 @@ title: Atoqqippaa
 period: June 2024
 description: "Development of a circular economy model for the recovery and reuse of composite materials from end-of-life kayaks, aimed at manufacturing first-aid equipment."
 img: assets/img/pr6.jpeg
+photo: assets/img/pr6.jpeg
+#photo_caption: "Didascalia sotto la foto (facoltativa)"
 importance: 6
 tags: [Circular Economy, Sustainable Design, Composite Materials]
 ---

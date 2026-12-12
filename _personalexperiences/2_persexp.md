@@ -2,10 +2,12 @@
 layout: project
 title: Cultural Exchange in Poland
 period: January 2023
-description: "Winter 2023 | Poland: Ostrów Mazowiecka and Warsaw"
-img: assets/img/pr1.jpeg
+description: "Winter 2023 | Ostrów Mazowiecka and Warsaw, Poland: Twin-town youth and historical exchange"
+img: assets/img/per2.jpeg
+photo: assets/img/per2.jpeg
+#photo_caption: "Didascalia sotto la foto (facoltativa)"
 importance: 2
-tags: [TAG1, TAG2, TAG3]
+tags: [International Cooperation, Historical Memory, Mutual Understanding]
 #github: https://github.com/your-github-username/your-repository
 ---
 

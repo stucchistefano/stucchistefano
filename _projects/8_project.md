@@ -4,6 +4,8 @@ title: Climb Up
 period: June 2025
 description: "Business Model, Marketing Analysis and Positioning of a compact, mobile climbing wall concept integrated with a digital training system, targeting the boutique gym and fitness centre market."
 img: assets/img/pr8.jpeg
+photo: assets/img/pr8.jpeg
+#photo_caption: "Didascalia sotto la foto (facoltativa)"
 importance: 4
 tags: [Business Model, Marketing Analysis, Digital Innovation, Business Strategy]
 ---
