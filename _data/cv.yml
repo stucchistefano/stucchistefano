@@ -1,100 +1,77 @@
 cv:
   name: Stefano Stucchi
-  label: Your Professional Title # e.g. Ph.D. Candidate
-  email: your.email@example.com
-  summary: Write here 2-3 lines that summarize who you are professionally, your main field of expertise, and what you are looking for or working on.
+  label: Ph.D. Candidate # e.g. Ph.D. Candidate
+  email: stefano.stucchi@polimi.it
+  summary: Mechanical Engineering Ph.D. Student at Politecnico di Milano focusing on wearable sensor technologies and computational modelling of human motion. I currently investigate the physiological effects of exercise on cerebral blood flow in Alzheimer’s Disease, alongside developing data-driven protocols for objective Paralympic classification. Experienced in building Python and MATLAB data analysis pipelines, I seek interdisciplinary collaborations at the intersection of biomechanics, digital health, and sports engineering.
 
   sections:
     Experience:
-      - company: "[Company or Institution Name]"
-        position: "[Your Role, e.g. Software Engineer Intern]"
-        location: City, Country
-        start_date: 2024
-        end_date: 2024
-        summary: Short description of what you did in this role.
-
-      - company: "[University / Institution Name]"
-        position: "[Your Role, e.g. Co-Supervisor and Tutor]"
-        location: Country
-        start_date: 2025
-        end_date: 2026
-        summary: Short description of the role.
-        highlights:
-          - "[Course or activity 1]: what you did (year)."
-          - "[Course or activity 2]: what you did (year)."
-
-      - company: "[University / Institution Name]"
-        position: Tutor
-        location: Country
-        start_date: 2022
-        end_date: 2024
-        summary: Tutor at the [Department Name].
-        highlights:
-          - "[Course 1] (Prof. [Name]): what you did (year)."
-          - "[Course 2] (Prof. [Name]): what you did (year)."
-          - "[Course 3] (Prof. [Name]): what you did (year)."
-
-      - company: "[Association or Organization Name]"
-        position: "[Role, e.g. Treasurer & Co-founder]"
-        location: Country
-        start_date: 2023
-        end_date: 2025
-        summary: Short description of the association and of your role.
-        highlights:
-          - "[Activity or project carried out within the association]."
+      - company: "Politecnico di Milano"
+        position: "Teaching Assistant / Lab Tutor"
+        location: Milan, Italy
+        start_date: 2026
+        end_date: 2029
+        summary: Teaching assistant and lab assistant for the English-taught Master’s course "Collaborative Robotics" in Mechanical Engineering at Politecnico di Milano. The activity includes assisting with lectures, supervising hands-on laboratory exercises, and providing ongoing academic support to students.
 
     Education:
-      - institution: "[University Name] [Department Name]"
-        location: Country
-        area: Your Field of Study
+      - institution: "Politecnico di Milano, Department of Mechanical Engineering"
+        location: Milan, Italy
+        area: Mechanical Engineering
         studyType: Ph.D.
-        start_date: 2025
-        end_date: 2028
+        start_date: 2026
+        end_date: 2029
         highlights:
-          - "Thesis title: [Title of your thesis]."
-          - "Supervisors: Prof. [Name] and Prof. [Name]."
+          - "<strong>Thesis title</strong>: Wearable Assistive Technologies for Walking Support in Frail Populations."
+          - "<strong>Supervisors</strong>: Prof. Francesco Braghin and Prof. Marta Gandolla."
 
-      - institution: "[University Name]"
-        location: Country
-        area: Your Field of Study
+      - institution: "Politecnico di Milano"
+        location: Milan, Italy
+        area: Sports Engineering - Mechanical Engineering
         studyType: M.Sc.
-        start_date: 2022
-        end_date: 2025
+        start_date: 2023
+        end_date: 2026
         highlights:
-          - "Thesis title: [Title of your master thesis]."
+          - "<strong>Thesis title</strong>: Methodological Contributions to Functional and Technical Assessment in Paralympic Water Polo Classification."
 
-      - institution: "[University Name]"
-        location: Country
-        area: Your Field of Study
+      - institution: "Politecnico di Milano"
+        location: Milan, Italy
+        area: Aerospace Engineering
         studyType: B.Sc.
-        start_date: 2019
-        end_date: 2022
+        start_date: 2020
+        end_date: 2023
+      
+      - institution: "Liceo Scientifico Filippo Lussana"
+        location: Bergamo, Italy
+        area: Scientific Curriculum
+        studyType: High School Diploma
+        start_date: 2015
+        end_date: 2020
 
     Publications:
-      - title: Accepted Research Paper
+      - title: Conference Proceedings
         authors:
-          - Stefano Stucchi
-        publisher: "[Conference or Journal Name]"
+          - Stefano Stucchi, Giuseppe Andreoni, Denise Bentivoglio, Leonardo Comotti, Alberto Pietrobon
+        publisher: "2026 Soft Robotics for Healthcare (SoRoH) - Bristol, United Kingdom"
         releaseDate: "2026-01-01"
-        summary: Short description of your contribution to the paper.
+        summary: "<strong>Article title</strong>: Seamless Integration of FES and EMG/IMU in Smart Pants to Enhance Autonomy in Elderly FES-Bike Rehabilitation."
 
-      - title: Poster Presentation
+      - title: Conference Proceedings
         authors:
-          - Stefano Stucchi
-        publisher: "[Event Name]"
-        releaseDate: "2026-01-01"
-        summary: Short description of the poster or presentation.
+          - Stefano Stucchi, Lorenzo Airoldi, Claudio Biffi, Mario Covarrubias, Sara Arlati
+        publisher: "CAD'25"
+        releaseDate: "2025-01-01"
+        summary: "<strong>Article title</strong>: VRocky - A VR Boxing Simulator for Amateurs and Young Students with Disabilities."
 
     Skills:
       - name: Coding
         level: Advanced
         icon: fa-solid fa-code
-        keywords: "Language 1, Language 2, Language 3, Language 4"
+        keywords: "MATLAB, Python, LaTeX"
 
       - name: "Software & Tools"
         level: Advanced
         icon: fa-solid fa-wrench
-        keywords: "Tool 1, Tool 2, Tool 3, Tool 4"
+        keywords: "Jupyter, Visual Studio Code, Figma, SolidWorks, Autodesk Inventor, Microsoft Office (Excel, Word, PowerPoint)"
 
     Languages:
       - name: Italian
