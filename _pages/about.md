@@ -1,8 +1,8 @@
 ---
 layout: about
-title: about
+title: About Me
 permalink: /
-subtitle: "PhD Student in Mechanical Engineering at Politecnico di Milano."
+subtitle: "<em>PhD Student in Mechanical Engineering at Politecnico di Milano</em>"
 
 profile:
   align: right
@@ -22,17 +22,18 @@ latest_posts:
   enabled: false # no blog section
 ---
 
-I am a [your current role] in the [Department / Team] at [Your University / Company]. My work, supervised by [Supervisor Name], focuses on [your main research or work topic]. My goal is to [what you want to achieve with your work], combining [method 1], [method 2], and [method 3].
+I am a Ph.D. Student in the Department of Mechanical Engineering at Politecnico di Milano. My research, supervised by Prof. Marta Gandolla and Prof. Francesco Braghin, focuses on Cognitive Decline (CD) and Alzheimer's Disease (AD) from a movement perspective: on one side, ecological, wearable-based monitoring of gait and exercise, and on the other, modelling how exercise may act on cerebral blood flow and on the clearance of the proteins associated with the disease.
 
-Prior to my current position, I earned my [Master's degree] in [Your Field] and my [Bachelor's degree] in [Your Field] from [Your Previous University]. During my studies, I worked on [a thesis or project] supervised by [Supervisor Name], where I [what you designed or developed].
+Prior to my Ph.D. studies, I earned both my Master’s degree in Mechanical Engineering and my Bachelor’s degree in Aerospace Engineering at Politecnico di Milano. During my Master’s thesis, I conducted research under the supervision of Prof. Marta Gandolla, developing a methodological approach based on measurable, sport-specific parameters to analyze the relationship between impairment and performance. The goals were to investigate current classification systems through literature reviews, interviews, and questionnaires, propose a theoretical protocol for instrumented physical assessment, and experimentally test four new exercises for technical in-water assessment.
 
 My current work focuses on two main areas:
 
-- [First main activity: what you are building or studying, and for what purpose].
-- [Second main activity: what you are building or studying, and for what purpose].
+- <strong>Movement-to-Brain Modelling & Wearable Tracking:</strong> Integrating real-world wearable sensor data with mathematical modelling of human movement and its physiological impact on cerebral blood flow to better understand exercise-driven mechanisms in Alzheimer’s Disease.
+- <strong>Instrumented Paralympic Assessment:</strong> Advancing Paralympic classification processes by developing and validating new sensor-driven protocols and measurable metrics to make impairment-performance evaluation more accurate and objective.
 
-My technical background is heavily rooted in [your core skills]. I previously worked as a [past role] at [Past Company], [what you did there]. I regularly develop [what you build] using [language 1], [language 2], and [tool 1], alongside platforms like [tool 2] and [tool 3].
+My technical background is rooted in the solid engineering skills built during my studies at Politecnico di Milano. I currently combine wearable sensor technologies with biomechanical and physiological modelling of human motion, regularly building structured pipelines for simulation, signal processing, and data analysis primarily leveraging Python and MATLAB.
 
-Beyond research, I am deeply committed to education. I currently [teaching or mentoring activity] at [Institution]. Previously, I served as [past teaching role] for [courses], mentoring students in [topics].
+Beyond research, I am deeply committed to teaching. I currently co-supervise Master’s thesis students at Politecnico di Milano and serve as a teaching assistant and lab tutor for the Master's course "Collaborative Robotics" in Mechanical Engineering.
 
-Outside of work, I stay active by [hobby 1] and [hobby 2]. When I am not [doing hobby 1], I spend a good portion of my downtime [hobby 3] and [hobby 4].
+Outside the lab and the classroom, I stay active by running, playing basketball, and going for hikes in the Alps or day trips to Italian cities of art. When I'm not exploring a new city or on the basketball court, I spend much of my free time watching sports, reading, and volunteering in my hometown community.
+
