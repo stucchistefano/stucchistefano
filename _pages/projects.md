@@ -1,6 +1,6 @@
 ---
 layout: page
-title: <strong>Projects</strong>
+title: Projects
 permalink: /projects/
 description: A collection of projects I've built over the years - spanning my academic studies, research and personal interests.
 nav: true

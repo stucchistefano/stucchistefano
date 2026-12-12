@@ -190,6 +190,8 @@ newsletter:
 collections:
   projects:
     output: true
+  personalexperiences:
+    output: true
 
 # -----------------------------------------------------------------------------
 # Jekyll settings
