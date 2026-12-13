@@ -2,7 +2,7 @@
 layout: about
 title: About Me
 permalink: /
-subtitle: "<em>PhD Student in Mechanical Engineering at Politecnico di Milano</em>"
+subtitle: "<em>Ph.D. Student in Mechanical Engineering at Politecnico di Milano</em>"
 
 profile:
   align: right
