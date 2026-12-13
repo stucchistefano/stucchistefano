@@ -6,7 +6,7 @@ subtitle: "<em>PhD Student in Mechanical Engineering at Politecnico di Milano</e
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: Ste_AboutMe.JPG
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Politecnico di Milano</p>
