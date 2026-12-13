@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://YOUR-GITHUB-USERNAME.github.io/sitemap.xml
+Sitemap: https://stucchistefano.github.io/sitemap.xml
